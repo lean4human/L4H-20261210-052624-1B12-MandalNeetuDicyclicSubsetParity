@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first admitted parameter n = 3 gives order 12. The even parameter n = 4 falls in the same range.",
+      "clause": "dicyclic-group",
+      "conclusion": "All three parity conjuncts use QuaternionGroup n with its actual multiplication and inverse.",
+      "definitions": "QuaternionGroup n models the order-4n presentation on a and b. The rotation a has order 2n, the square of b is a to the power n, and conjugation by b inverts a.",
+      "dependencies": "The group and finite type come from Mathlib. The paper gives the presentation in §1 p. 2 and the two normal-form families in §1 p. 3.",
+      "hypotheses": "The bound 3 ≤ n supplies NeZero n and hence the finite group instance. Both sides require the same positive parameter.",
+      "nonvacuity": "The group at n = 3 exists and provides subsets at each admissible size from 2 through 6.",
+      "quantifiers": "The proposition fixes QuaternionGroup n separately for every natural n satisfying 3 ≤ n. The range includes integers of either parity.",
+      "scope_and_credit": "The group belongs to the scope of Mandal and Neetu’s Question 6.3. The dihedral group in the Miller–Vissuet conjecture on p. 2 has a different presentation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Diagonal pairs are permitted at both size endpoints and contribute the identity to the right quotient set.",
+      "clause": "product-and-right-quotient",
+      "conclusion": "Each image is a finite set of group elements. Its cardinality counts distinct values.",
+      "definitions": "The product image is xy.1 * xy.2. The right quotient image is xy.1 * xy.2⁻¹ and inverts only the second entry.",
+      "dependencies": "Finset.product enumerates ordered input pairs and Finset.image deduplicates outputs under multiplication and inversion.",
+      "hypotheses": "The images take a group with decidable equality and a finite subset. Diagonal pairs are allowed.",
+      "nonvacuity": "There are admissible subsets, since each subset size is at least two and at most 2n in a group of order 4n.",
+      "quantifiers": "The two images range over all ordered pairs with both entries drawn independently from the selected subset A.",
+      "scope_and_credit": "The authors define these two sets in §1 p. 2. Definition 1.1 fixes how their cardinalities classify subsets.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The predicates apply unchanged at m = 2 and m = 2n. Equality goes to the balanced class. Any one filtered count can be zero.",
+      "clause": "three-unrestricted-counts",
+      "conclusion": "The outer card returns the natural count of subsets satisfying the designated comparison. In the MSTD filter the smaller right quotient cardinality sits to the left of <.",
+      "definitions": "The powersetCard of the finite universe gives all subsets of size m. The filters test product cardinality greater than, less than, or equal to right quotient cardinality in that order.",
+      "dependencies": "Finset.powersetCard supplies the family and the two image helpers supply the sizes used for natural-number comparisons.",
+      "hypotheses": "The count functions take a finite group with decidable equality and a natural size m. The subset family is unrestricted.",
+      "nonvacuity": "The family is inhabited for all admissible pairs since 2 ≤ m ≤ 2n ≤ 4n. Its three comparison classes partition the family.",
+      "quantifiers": "For a fixed admissible pair n and m each filter examines every distinct m-element subset of the ambient group once.",
+      "scope_and_credit": "The counts are the unrestricted quantities from §1 p. 4. The distinct notation for counts restricted to a type appears immediately afterward.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first allowed n and both size endpoints are included. At n = 3 the full range is every integer from two through six.",
+      "clause": "universal-simultaneous-evenness",
+      "conclusion": "The conjunction asserts simultaneous evenness of all three counts for every admissible pair. It is the affirmative proposition P asked about in the paper.",
+      "definitions": "Even is applied separately to each of the three natural counts for the same QuaternionGroup n and the same size m.",
+      "dependencies": "The target uses Mathlib parity and the three finite counts. The pinned TrureTuring result is imported by the separate candidate solution.",
+      "hypotheses": "The only numerical bounds are 3 ≤ n and the inclusive 2 ≤ m ≤ 2n. The preceding observations in the paper concern odd n at sizes two and three.",
+      "nonvacuity": "The pair n = 3 and m = 4 satisfies all numerical hypotheses and gives the admissible instance used by the fixed disproof.",
+      "quantifiers": "There are universal binders for n and m. The natural-number bounds imply the source requirement that both integers are positive.",
+      "scope_and_credit": "Mandal and Neetu pose the full question in §6 p. 18. TrureTuring’s fixed result supplies a formal disproof of the complete affirmative proposition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "96ed9fde6cc409bf3b30c24f7afa549a3dfaebe570cc64725cd8fd30d7d72c13",
+  "repository": "lean4human/L4H-20261210-052624-1B12-MandalNeetuDicyclicSubsetParity",
+  "reviewer_operation": "site-review-oVKQAvjjOzpBUYM61oOcd75x18kbcfW34jR0SL5tM2M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the complete Question 6.3 on p. 18, including all three counts and both size bounds, with the frozen affirmative proposition. The four clause anchors cover the group from §1 pp. 2–3, the ordered products and right quotients from p. 2, the unrestricted count definitions from p. 4 and the universal parity conjunction on p. 18. The surrounding odd-parameter observations and the paper’s other questions have separate scopes.",
+  "source_digest": "a245a92ce74641c154bdd3a682b2d27c01a57d90a0f7de2ad732dfee912e6850",
+  "target_id": "proposition"
+}
