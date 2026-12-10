@@ -24,6 +24,30 @@
           "value": "此题询问在二元和三元子集中观察到的计数偶性，能否推广到双循环群中原题范围内的所有子集大小。"
         }
       },
+      "review": {
+        "boundary_cases": "The n = 3 boundary and both size endpoints apply. Equal pair entries are permitted. The balanced comparison handles equality of cardinalities.",
+        "correspondence": {
+          "conclusion": "Every admissible pair is required to satisfy a conjunction of evenness for the MSTD, MDTS and balanced counts, respectively.",
+          "correspondence": "QuaternionGroup n supplies the group. Finset images deduplicate ordered products and right quotients. Filtering powersetCard by the three comparisons yields the three unrestricted counts.",
+          "definitions": "The dicyclic presentation and the product and right quotient definitions come from §1 pp. 2–3. The unrestricted counts come from §1 p. 4.",
+          "hypotheses": "Both parameters are positive integers. The bound n ≥ 3 allows either parity. The inequalities 2 ≤ m ≤ 2n include both endpoints.",
+          "reviewer": "site-review-oVKQAvjjOzpBUYM61oOcd75x18kbcfW34jR0SL5tM2M",
+          "scope": "The target states the full affirmative Question 6.3. The gcd questions, asymptotic conjectures and dihedral conjecture are separate propositions.",
+          "source_statement": "Mandal and Neetu, arXiv:2602.09073v1, §6 p. 18, Question 6.3, asks whether all three unrestricted counts are even for every admissible pair."
+        },
+        "dependencies": "Target imports Mathlib and uses QuaternionGroup, Finset and Even. The cited TrureTuring declaration is used by the candidate solution.",
+        "domains": "Natural n and m range over the values satisfying the source bounds. The subsets are drawn from the full QuaternionGroup n and each has precisely m distinct elements.",
+        "evidence": {
+          "audit_sha256": "3d0455b3c9f797d896eb51d05e43a54988e78eeb89b5b2f7817310bb785df0e7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "96ed9fde6cc409bf3b30c24f7afa549a3dfaebe570cc64725cd8fd30d7d72c13"
+        },
+        "nonvacuity": "For example, n = 3 and m = 4 satisfy the numerical bounds. The corresponding order-12 group has four-element subsets.",
+        "preparer": "site-publication-8269ea35564d28bc6a549da331c849c6438a3fce",
+        "reviewer": "site-review-oVKQAvjjOzpBUYM61oOcd75x18kbcfW34jR0SL5tM2M",
+        "source_sha256": "a245a92ce74641c154bdd3a682b2d27c01a57d90a0f7de2ad732dfee912e6850",
+        "target_digest": "01646e2b9cb83fd0fb0f57aeac75071832b8973549c5b0eb2338067e955dbbc5"
+      },
       "source": {
         "authors": [
           "Sagar Mandal",
@@ -35,7 +59,7 @@
         "revision": "8269ea35564d28bc6a549da331c849c6438a3fce",
         "sha256": "a245a92ce74641c154bdd3a682b2d27c01a57d90a0f7de2ad732dfee912e6850"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "01646e2b9cb83fd0fb0f57aeac75071832b8973549c5b0eb2338067e955dbbc5"
     }
   }
