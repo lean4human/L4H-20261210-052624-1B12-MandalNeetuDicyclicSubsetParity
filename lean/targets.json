@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-052624-1B12-MandalNeetuDicyclicSubsetParity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Determine whether, for every pair of positive integers $n,m$ with $n\\ge 3$ and $2\\le m\\le 2n$, the three counts $S_{\\mathrm{Dic}_{4n}}(m)$, $D_{\\mathrm{Dic}_{4n}}(m)$ and $B_{\\mathrm{Dic}_{4n}}(m)$ are all even.",
+          "title": "Are all three dicyclic subset counts even? (Mandal–Neetu, Question 6.3)",
+          "value": "The question asks whether the even counts observed at sizes two and three extend to every admissible subset size in dicyclic groups."
+        },
+        "zh": {
+          "statement": "判断下述命题是否成立。对每一对满足 $n\\ge 3$ 且 $2\\le m\\le 2n$ 的正整数 $n,m$，三个计数 $S_{\\mathrm{Dic}_{4n}}(m)$、$D_{\\mathrm{Dic}_{4n}}(m)$ 和 $B_{\\mathrm{Dic}_{4n}}(m)$ 都是偶数。",
+          "title": "双循环群的三类子集计数是否均为偶数？（Mandal–Neetu 第 6.3 题）",
+          "value": "此题询问在二元和三元子集中观察到的计数偶性，能否推广到双循环群中原题范围内的所有子集大小。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sagar Mandal",
+          "Neetu"
+        ],
+        "locator": "§6, Question 6.3, printed p. 18 (PDF p. 18). The versioned TeX source is Main.tex, line 792.",
+        "path": "README.md",
+        "prior_credit": "Mandal and Neetu pose Question 6.3 after recording evenness for odd n at sizes two and three from Theorems 1.4 and 1.6. TrureTuring refutes the full assertion at n = 3 and m = 4 using the odd total of 495 four-element subsets.",
+        "revision": "8269ea35564d28bc6a549da331c849c6438a3fce",
+        "sha256": "a245a92ce74641c154bdd3a682b2d27c01a57d90a0f7de2ad732dfee912e6850"
+      },
+      "state": "preparing",
+      "target_digest": "01646e2b9cb83fd0fb0f57aeac75071832b8973549c5b0eb2338067e955dbbc5"
+    }
+  }
 }
